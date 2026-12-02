@@ -4,9 +4,7 @@ using namespace std;
 int main() {
     int n;
     char x;
-    cout<<"masukan jumlah baris : ", cin >> n;
-    cout<<"masukan simbol : ", cin >> x;
-    
+   cin>> n >> x;
 
     for (int i = 1; i <= n; i++) {
         
