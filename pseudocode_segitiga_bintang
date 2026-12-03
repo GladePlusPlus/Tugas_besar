@@ -1,0 +1,22 @@
+MULAI
+  DEKLARASI N : INTEGER
+  DEKLARASI X : CHAR
+  DEKLARASI i, s, j : INTEGER
+
+  INPUT N, X
+
+  FOR i <- 1 TO N DO
+    FOR s <- 1 TO (N - i) DO
+      OUTPUT " "
+    END FOR
+
+    FOR j <- 1 TO i DO
+      OUTPUT X
+      IF j < i THEN
+        OUTPUT " "
+      END IF
+    END FOR
+
+    OUTPUT BARIS_BARU
+  END FOR
+SELESAI
